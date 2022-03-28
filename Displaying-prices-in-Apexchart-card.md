@@ -6,7 +6,7 @@ It is required to have the custom apexchart card installed before this will work
 Follow the instructions here: https://github.com/RomRider/apexcharts-card
 
 ### How to
-Edit your dashboard and select `Add Card`.
+Edit your dashboard and select `Add Card`.<br>
 Scroll to the bottom and select `Manual`
 
 Replace the code in the window with this:
