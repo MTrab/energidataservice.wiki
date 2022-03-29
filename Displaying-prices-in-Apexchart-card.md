@@ -19,14 +19,14 @@ experimental:
   color_threshold: true
 graph_span: 24h
 header:
-  title: Price pr. hour (DKK/kWh)
+  title: Elpriser pr. time (kr/kWh)
   show: true
 span:
   start: hour
   offset: '-2h'
 now:
   show: true
-  label: Now
+  label: Nu
 yaxis:
   - min: 0
     apex_config:
@@ -35,11 +35,15 @@ series:
   - entity: sensor.energi_data_service_west_of_the_great_belt
     type: column
     data_generator: |
-      return entity.attributes.raw_today.map((start, index) => {
+      var data = entity.attributes.raw_today.map((start, index) => {
         return [new Date(start["hour"]).getTime(), entity.attributes.raw_today[index]["price"]];
-      }).concat(entity.attributes.raw_tomorrow.map((start, index) => {
-        return [new Date(start["hour"]).getTime(), entity.attributes.raw_tomorrow[index]["price"]];
-      }));
+      });
+      if (entity.attributes.tomorrow_valid) {
+        data.concat(entity.attributes.raw_tomorrow.map((start, index) => {
+          return [new Date(start["hour"]).getTime(), entity.attributes.raw_tomorrow[index]["price"]];
+        }));
+      }
+      return data;
     float_precision: 2
     color_threshold:
       - value: 0
@@ -50,6 +54,4 @@ series:
         color: red
       - value: 5
         color: darkred
-      - value: 6
-        color: black
 ```
