@@ -35,13 +35,17 @@ series:
   - entity: sensor.energi_data_service_west_of_the_great_belt
     type: column
     data_generator: |
-      var data = entity.attributes.raw_today.map((start, index) => {
+      var today = entity.attributes.raw_today.map((start, index) => {
         return [new Date(start["hour"]).getTime(), entity.attributes.raw_today[index]["price"]];
       });
       if (entity.attributes.tomorrow_valid) {
-        data.concat(entity.attributes.raw_tomorrow.map((start, index) => {
+        var tomorrow = entity.attributes.raw_tomorrow.map((start, index) => {
           return [new Date(start["hour"]).getTime(), entity.attributes.raw_tomorrow[index]["price"]];
-        }));
+        });
+
+        var data = today.concat(tomorrow);
+      } else {
+        var data = today
       }
       return data;
     float_precision: 2
