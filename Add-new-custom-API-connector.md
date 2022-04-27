@@ -5,7 +5,7 @@ Should the connector be of public interest, please create a Pull Request with th
 **IMPORTANT!**<br/>
    Class constructor name is **required** to be `Connector` and be defined in a file named `__init__.py` in a directory with a unique name.
 
-## Attributes used:
+## Attributes used
 | Attribute name | Type | Purpose | Description |
 | - | :-: | :-: | - |
 | SOURCE_NAME | str | Required | The name used for attribution |
@@ -13,12 +13,12 @@ Should the connector be of public interest, please create a Pull Request with th
 | EXTRA_REGIONS | dict | Optional | Extra regions to add to the default `REGIONS` in [const.py](https://github.com/MTrab/energidataservice/blob/master/custom_components/energidataservice/const.py) (Same format used in both places) |
 | EXTRA_CURRENCIES | dict | Optional | Extra representations of currencies not already found in `CURRENCY_LIST` in  in [const.py](https://github.com/MTrab/energidataservice/blob/master/custom_components/energidataservice/const.py) (Same format used in both places) |
 
-## Required functions:
+## Required functions
 | Function name | Result type | Description |
 | - | :-: | - |
 | async_get_spotprices | None | Fetch the spotprices from API and store in local variable |
 
-## Required properties:
+## Required properties
 _Remember to decorate the properties with `property`_
 | Property name | Result type | Description |
 | - | :-: | - |
