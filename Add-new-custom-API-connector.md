@@ -19,7 +19,7 @@ Should the connector be of public interest, please create a Pull Request with th
 | async_get_spotprices | None | Fetch the spotprices from API and store in local variable |
 
 ## Required properties
-_Remember to decorate the properties with `property`_<br/>
+_NOTE: Remember to decorate the properties with `property`_<br/>
 _NOTE: The resulting prices for today and tomorrow are expected to be returned in EUR/MWh_
 | Property name | Result type | Description |
 | - | :-: | - |
