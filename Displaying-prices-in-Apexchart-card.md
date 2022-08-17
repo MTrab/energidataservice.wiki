@@ -32,7 +32,7 @@ yaxis:
     apex_config:
       tickAmount: 5
 series:
-  - entity: sensor.energi_data_service_west_of_the_great_belt
+  - entity: sensor.energi_data_service
     type: column
     data_generator: |
       var today = entity.attributes.raw_today.map((start, index) => {
@@ -70,7 +70,7 @@ Create these sensors (remember to rename the `entity_id` property to match your 
 sensor:
   - platform: statistics
     name: Average energy price last 30d mean
-    entity_id: sensor.energi_data_service_west_of_the_great_belt
+    entity_id: sensor.energi_data_service
     state_characteristic: mean
     sampling_size: 760
     max_age:
@@ -78,7 +78,7 @@ sensor:
 
   - platform: statistics
     name: Energy price last 30d (std)
-    entity_id: sensor.energi_data_service_west_of_the_great_belt
+    entity_id: sensor.energi_data_service
     state_characteristic: standard_deviation
     sampling_size: 512
     max_age:
@@ -86,7 +86,7 @@ sensor:
 
   - platform: statistics
     name: Energy price last 30d (mean)
-    entity_id: sensor.energi_data_service_west_of_the_great_belt
+    entity_id: sensor.energi_data_service
     state_characteristic: mean
     sampling_size: 512
     max_age:
@@ -114,7 +114,7 @@ Replace the code in the window with this:
 ```
 type: custom:config-template-card
 entities:
-  - sensor.energi_data_service_west_of_the_great_belt
+  - sensor.energi_data_service
   - sensor.historic_energy_price_percentiles
 config_templates: default
 variables:
@@ -193,7 +193,7 @@ card:
         decimalsInFloat: 1
   series:
     - name: Nu
-      entity: sensor.energi_data_service_west_of_the_great_belt
+      entity: sensor.energi_data_service
       color: rgb(33, 150, 243)
       float_precision: 2
       data_generator: |
@@ -201,7 +201,7 @@ card:
       show:
         in_chart: false
     - name: Current
-      entity: sensor.energi_data_service_west_of_the_great_belt
+      entity: sensor.energi_data_service
       stroke_width: 3
       float_precision: 2
       type: line
