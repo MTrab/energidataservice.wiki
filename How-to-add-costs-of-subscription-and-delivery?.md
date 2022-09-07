@@ -2,6 +2,8 @@ To add costs for subscription and delivery, you can use a template like the one 
 This template are made for use with Modstrøm Klima Plus in DinEl delivery area.<br>
 Subscription prices are pr. month or pr. year, so they are a calculated average as every calculation are made pr. kWh.
 
+_ALL prices are to be entered **WITHOUT** VAT!_
+
 ```
 {% set costs = {
     "elafgift": 1.12875,
