@@ -6,12 +6,12 @@ _ALL prices are to be entered **WITHOUT** VAT!_
 
 ```
 {% set costs = {
-    "elafgift": 1.12875,
-    "nettarif_lav": 0.1112,
-    "nettarif_spids": 0.3462,
-    "abonnement_net": 0.1178,
-    "eltillaeg_ellev": 0.10,
-    "abonnement_ellev": 0.10
+    "elafgift": 0.763,
+    "nettarif_lav": 0.1636,
+    "nettarif_spids": 0.4537,
+    "abonnement_net": 0.09425,
+    "eltillaeg_ellev": 0.07,
+    "abonnement_ellev": 0.725
     } %}
 
 {% if now().month >= 10 or now().month < 4 %}
