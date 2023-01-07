@@ -4,6 +4,12 @@ Subscription prices are pr. month or pr. year, so they are a calculated average 
 
 _ALL prices are to be entered **WITHOUT** VAT!_
 
+These extra properties can be used in the templates:
+| Property | Description |
+|---|---|
+| now | The current timestamp object |
+| tariffs | Dictionary containing all tariff data |
+
 ### Using automatic tariff data
 If you are using automatic fetching of tariff data, the only additional costs that are needed would be if your electrical company implies some extra charges/fees - all net fees are added automatic.
 
