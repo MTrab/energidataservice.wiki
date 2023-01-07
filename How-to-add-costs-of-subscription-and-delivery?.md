@@ -4,6 +4,17 @@ Subscription prices are pr. month or pr. year, so they are a calculated average 
 
 _ALL prices are to be entered **WITHOUT** VAT!_
 
+### Using automatic tariff data
+If you are using automatic fetching of tariff data, the only additional costs that are needed would be if your electrical company implies some extra charges/fees - all net fees are added automatic.
+
+A template would then look something like this
+
+`{{0.03544|float}}`
+
+The `0.03544` is the extra fee added from the electrical company - in this case `Norlys` is the electrical company and the contract is for `FlexEl`.<br/>
+You can find these numbers in your contract with your electrical company, on the company home page or your could find them on https://elspotpris.dk
+
+### Example template
 ```
 {% set costs = {
     "elafgift": 0.763,
