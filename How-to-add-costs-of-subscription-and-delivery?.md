@@ -4,7 +4,7 @@ Subscription prices are pr. month or pr. year, so they are a calculated average 
 
 _ALL prices are to be entered **WITHOUT** VAT!_
 
-These extra properties can be used in the templates:
+### Extra properties can be used in the templates:
 | Property | Description |
 |---|---|
 | now | The current timestamp object |
