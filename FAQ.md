@@ -9,3 +9,6 @@ If for some reason the data release are delayed, the integration will retry unti
 That might be because you have not set your local currency in Home Assistant configuration.<br>
 The integration uses the currency setting in Home Assistant.<br>
 Go to `Settings -> System -> General` and set your currency. After a restart of Home Assistant the prices will be shown in the selected currency.
+
+### What is the default Additional Costs template
+The default Additional Costs template is `{{0.0|float}}`
