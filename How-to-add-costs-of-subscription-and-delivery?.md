@@ -59,3 +59,35 @@ You can find these numbers in your contract with your electrical company, on the
 }}
 {% endif %}
 ```
+
+### Additional costs template when using tariff data
+
+This is a list of known additional costs based on subscriptions.
+
+As there is no API to pull these data from, it will still be necessary to add one of these small additional cost templates.
+
+_NOTE!_ This list is manually maintained, and if one of the templates are no longer correct, please do report this.<br/>
+A great source for these informations is [Elspotpris.dk](https://elspotpris.dk) for the Danish market.
+
+Subscription | Template
+---|---:
+andel energi - TimeEnergi | {{0.161&#124;float(0)}}
+andel energi - Variable pris | {{0.045&#124;float(0)}}
+AURA FlexEl | {{0.05&#124;float(0)}}
+Clever Power | {{0.008&#124;float(0)}}
+Elforbundet - Vindstød | {{0.00&#124;float(0)}}
+Energi Fyn - SpotEl | {{0.076&#124;float(0)}}
+EWII Grøn Indkøbspris | {{0.03&#124;float(0)}}
+Forsyning Helsingør - Kronborg El | DK1: {{0.05319&#124;float(0)}}, DK2: {{0.1456&#124;float(0)}}
+Forsyning Helsingør - Kronborg El+ | DK1: {{0.01319&#124;float(0)}}, DK2: {{0.1056&#124;float(0)}}
+Gasel | {{0.008&#124;float(0)}}
+GNP Energy - Fordel Plus el | {{0.048&#124;float(0)}}
+Grøn OK El Flex | {{0.2057&#124;float(0)}}
+Jysk Energi - FDM Strøm | {{0.0275&#124;float(0)}}
+Jysk Energi - Min Strøm | {{0.04&#124;float(0)}}
+Kärnfull | {{0.024&#124;float(0)}}
+Modstrøm Grundprodukt | {{0.26&#124;float(0)}}
+nettopower | {{0.1&#124;float(0)}}
+Norlys FlexEl | {{0.03544&#124;float(0)}}
+NRGi - Bevar-Mig-El | {{0.1184&#124;float(0)}}
+NRGi - Indkøbspris | {{0.0384&#124;float(0)}}
