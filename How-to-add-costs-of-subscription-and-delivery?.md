@@ -91,3 +91,13 @@ nettopower | {{0.1&#124;float(0)}}
 Norlys FlexEl | {{0.03544&#124;float(0)}}
 NRGi - Bevar-Mig-El | {{0.1184&#124;float(0)}}
 NRGi - Indkøbspris | {{0.0384&#124;float(0)}}
+OK El Flex | {{0.10570&#124;float(0)}}
+SEF Energi A/S - FleksVIND | {{0.136&#124;float(0)}}
+Velkommen | {{0.15&#124;float(0)}}
+Verdo Variable Timepris | {{0.06&#124;float(0)}}
+Vindstød DanskVind | {{0.005&#124;float(0)}}
+Vindstød LokalVind | {{0.005&#124;float(0)}}
+Vindstød SpotVind | {{0.19&#124;float(0)}}
+Vindstød VEstrøm | {{0.012&#124;float(0)}}
+Watts | {{0.0&#124;float(0)}}
+Ø-Strøm - SpotEL | {{0.08&#124;float(0)}}
