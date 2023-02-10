@@ -1,5 +1,5 @@
 If you live in Denmark and have electrical heating registered in BBR, you get your electrical fee reduced if you are using over 4000kWh pr. year.<br/>
-The 4000kWh is spread evenly over the year, giving a monthly "limit" of 334kWh.
+The 4000kWh is spread evenly over the year, giving a monthly "limit" of 334kWh before reduction.
 
 To have this reflected in Home Assistant you can use this template, only requirement is that you have something reading your usage realtime.
 
