@@ -10,6 +10,7 @@ _ALL prices are to be entered **WITHOUT** VAT!_
 | now | The current timestamp object |
 | current_tariff | The sum of the tariffs for the hour |
 | current_price | The current spot price |
+| el_afgift | The current el afgift value as defined by the Danish government |
 
 ### Using automatic tariff data
 If you are using automatic fetching of tariff data, the only additional costs that are needed would be if your electrical company implies some extra charges/fees - all net fees are added automatic.
