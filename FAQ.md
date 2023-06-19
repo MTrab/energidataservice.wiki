@@ -12,3 +12,7 @@ Go to `Settings -> System -> General` and set your currency. After a restart of 
 
 ### What is the default Additional Costs template
 The default Additional Costs template is `{{0.0|float}}`
+
+### Why cant I use a negative value in the additional_cost template?
+You can!<br />
+You need to specify the additional_cost like this `{{"-1.23"|float}}` for the Jinja interpreter to be able to handle this correct.
