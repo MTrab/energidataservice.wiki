@@ -91,7 +91,7 @@ Jysk Energi - Min Strøm | {{0.04&#124;float(0)}}
 Kärnfull | {{0.024&#124;float(0)}}
 Modstrøm Grundprodukt | {{0.26&#124;float(0)}}
 nettopower | {{0.1&#124;float(0)}}
-Norlys FlexEl | {{0.03544&#124;float(0)}}
+Norlys FlexEl | {{0.08&#124;float(0)}}
 NRGi - Bevar-Mig-El | {{0.1184&#124;float(0)}}
 NRGi - Indkøbspris | {{0.0384&#124;float(0)}}
 OK El Flex | {{0.10570&#124;float(0)}}
