@@ -11,6 +11,7 @@ _ALL prices are to be entered **WITHOUT** VAT!_
 | current_tariff | The sum of the tariffs for the hour |
 | current_price | The current spot price |
 | el_afgift | The current el afgift value as defined by the Danish government |
+| chargeowner_tariff | The raw chargeowner tariff (ie. N1 if that's your chargeowner) |
 
 ### Using automatic tariff data
 If you are using automatic fetching of tariff data, the only additional costs that are needed would be if your electrical company implies some extra charges/fees - all net fees are added automatic.
