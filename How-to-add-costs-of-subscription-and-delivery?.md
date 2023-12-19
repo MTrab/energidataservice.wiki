@@ -74,7 +74,7 @@ A great source for these informations is [Elspotpris.dk](https://elspotpris.dk) 
 
 Subscription | Template
 ---|---:
-andel energi - TimeEnergi | {{0.161&#124;float(0)}}
+andel energi - TimeEnergi | {{0.132&#124;float(0)}}
 andel energi - Variable pris | {{0.045&#124;float(0)}}
 AURA FlexEl | {{0.08&#124;float(0)}}
 Clever Power | {{0.008&#124;float(0)}}
