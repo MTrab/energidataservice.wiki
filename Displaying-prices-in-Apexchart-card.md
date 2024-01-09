@@ -86,14 +86,6 @@ sensor:
     max_age:
       days: 30
 
-  - platform: statistics
-    name: Energy price last 30d (mean)
-    entity_id: sensor.energi_data_service
-    state_characteristic: mean
-    sampling_size: 512
-    max_age:
-      days: 30
-
 template:
   - sensor:
     - name: Historic Energy Price Percentiles
