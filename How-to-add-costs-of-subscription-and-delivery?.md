@@ -21,7 +21,7 @@ A template would then look something like this
 `{{0.03544|float}}`
 
 The `0.03544` is the extra fee added from the electrical company - in this case `Norlys` is the electrical company and the contract is for `FlexEl`.<br/>
-You can find these numbers in your contract with your electrical company, on the company home page or your could find them on https://elspotpris.dk
+You can find these numbers in your contract with your electrical company, on the company home page or your could find them on https://stromligning.dk
 
 ### Example template for extra costs
 ```
