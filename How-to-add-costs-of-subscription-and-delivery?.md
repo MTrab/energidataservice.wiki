@@ -70,7 +70,7 @@ This is a list of known additional costs based on subscriptions.
 As there is no API to pull these data from, it will still be necessary to add one of these small additional cost templates.
 
 _NOTE!_ This list is manually maintained, and if one of the templates are no longer correct, please do report this.<br/>
-A great source for these informations is [Elspotpris.dk](https://elspotpris.dk) for the Danish market.
+A great source for these informations is [Stromligning.dk](https://stromligning.dk/) for the Danish market.
 
 Subscription | Template
 ---|---:
