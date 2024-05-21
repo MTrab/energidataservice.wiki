@@ -23,7 +23,7 @@ A template would then look something like this
 The `0.03544` is the extra fee added from the electrical company - in this case `Norlys` is the electrical company and the contract is for `FlexEl`.<br/>
 You can find these numbers in your contract with your electrical company, on the company home page or your could find them on https://stromligning.dk
 
-### Example template for extra costs
+### Example template for extra costs if NOT using automatic tariff data
 ```
 {% set costs = {
     "elafgift": 0.763,
@@ -63,7 +63,7 @@ You can find these numbers in your contract with your electrical company, on the
 {% endif %}
 ```
 
-### Additional costs template when using tariff data
+### Additional costs template when USING automatic tariff data
 
 This is a list of known additional costs based on subscriptions.
 
