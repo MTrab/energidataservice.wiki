@@ -5,7 +5,7 @@ To have this reflected in Home Assistant you can use this template, only require
 
 Example:
 ```
-{% if states("sensor.hovedforsyning_energy_total_current_month") | float > 334 %}   
+{% if states("sensor.hovedforsyning_energy_total_current_month") | float(0) > 334 %}   
   {% set reduction = ( el_afgift - 0.008 ) | float(0) %}
 {% endif %}
 
