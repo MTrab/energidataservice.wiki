@@ -75,7 +75,7 @@ A great source for these informations is [Stromligning.dk](https://stromligning.
 Subscription | Template
 ---|---:
 andel energi - TimeEnergi | {{0.132&#124;float(0)}}
-andel energi - Variable pris | {{0.045&#124;float(0)}}
+andel energi - Variable pris | {{0.1114|float(0)}}
 AURA FlexEl | {{0.08&#124;float(0)}}
 Clever Power | {{0.0154&#124;float(0)}}
 Elforbundet - Vindstød | {{0.00&#124;float(0)}}
