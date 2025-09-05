@@ -5,11 +5,11 @@ To have this reflected in Home Assistant you can use this template, only require
 
 Example:
 ```
-{% if states("sensor.hovedforsyning_energy_total_current_month") | float(0) > 334 %}   
+{% if states("sensor.yearly_import_energy") | float(0) > 4000 %}
   {% set reduction = ( el_afgift - 0.008 ) | float(0) %}
 {% endif %}
 
-{{ 0.012 - reduction | default(0) | float(0) }}
+{{ 0.04 - reduction | default(0) | float(0) }}
 ```
 
-You just need to replace `sensor.hovedforsyning_energy_total_current_month` with an entity containing your monthly usage and the 0.012 according to your subscription fees ([see here for a list of known fees](https://github.com/MTrab/energidataservice/wiki/How-to-add-costs-of-subscription-and-delivery%3F#additional-costs-template-when-using-tariff-data))
+You just need to replace `sensor.yearly_import_energy` with an entity containing your monthly usage and the 0.04 according to your subscription fees ([see here for a list of known fees](https://github.com/MTrab/energidataservice/wiki/How-to-add-costs-of-subscription-and-delivery%3F#additional-costs-template-when-using-tariff-data))
